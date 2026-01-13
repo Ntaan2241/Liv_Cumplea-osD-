@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Felices 25 Liv! 🎉</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="expanded-img">
+    </div>
+
+    <div class="app-container">
+        
+        <div id="cover-screen">
+            <div class="gift-icon">🎁</div>
+            <h1 class="cover-title">Para Liv</h1>
+            <p class="cover-subtitle">Tienes una sorpresa pendiente</p>
+            <button class="btn-abrir" id="btnAbrir">✨ ABRIR CARTA ✨</button>
+            <p class="small-text">(Sube el volumen 🔊)</p>
+        </div>
+
+        <header class="header">
+            <h2>¡Feliz Cumpleaños! 🎂</h2>
+        </header>
+
+        <main class="main-content">
+            
+            <section id="tab-inicio" class="tab active">
+                <div class="photo-frame">
+                    <img src="Portada.png" alt="Portada" class="zoomable" onerror="this.src='https://placehold.co/400x300?text=Error+Portada.png'">
+                </div>
+                
+                <h2 class="section-title">¡Bienvenida al Nivel 25!</h2>
+                
+                <div class="message-card">
+                    <p>"Holaap Liv, bienvenida a los 25, ya es un cuarto de siglo, así que cuidado con los dolores de espalda jaja."</p>
+                </div>
+
+                <div class="chicken-alert">
+                    <span class="chicken-icon">🐔</span>
+                    <div class="chicken-text">
+                        <strong>ADVERTENCIA:</strong><br>
+                        "Cuídate y pásala bonito eh, sino te agarraré a picotazos •~•"<br>
+                        <span class="chicken-sign">— Atte, la gallina :p;</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tab-carta" class="tab">
+                <h3 class="section-header">📜 Dedicatoria</h3>
+                <div class="message-card paper-texture">
+                    <p>Hablando en serio Liv, quería decirte que valoro mucho nuestra amistad. Eres una persona muy auténtica.</p>
+                    <p>Desde el momento que te conocí lit conectamos muy rápido ⚡, de esa gente que ya casi no se encuentra (y menos en un juego).</p>
+                    <div class="divider"></div>
+                    <p>Quiero que sepas que eres especial y no dejes que nadie diga lo contrario.</p>
+                    <p>A pesar que dejemos de hablar días o meses, siempre tendrás aquí un amigo en quien confiar.</p>
+                    <p class="highlight-text">¡Pasala bonito amiguita! D:</p>
+                </div>
+            </section>
+
+            <section id="tab-galeria" class="tab">
+                <h3 class="section-header">📸 Nuestro Álbum</h3>
+                <p class="subtitle-text">Toca las fotos para ampliar</p>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img src="foto1.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto1'"></div>
+                    <div class="gallery-item"><img src="foto2.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto2'"></div>
+                    <div class="gallery-item"><img src="foto3.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto3'"></div>
+                    <div class="gallery-item"><img src="foto4.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto4'"></div>
+                    <div class="gallery-item"><img src="foto5.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto5'"></div>
+                    <div class="gallery-item"><img src="foto6.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto6'"></div>
+                    <div class="gallery-item"><img src="foto7.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto7'"></div>
+                    <div class="gallery-item"><img src="foto8.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto8'"></div>
+                    <div class="gallery-item"><img src="foto9.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto9'"></div>
+                    <div class="gallery-item"><img src="foto10.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto10'"></div>
+                    <div class="gallery-item"><img src="foto11.png" class="zoomable" onerror="this.src='https://placehold.co/150?text=foto11'"></div>
+                </div>
+            </section>
+
+            <section id="tab-story" class="tab">
+                <h3 class="section-header">📅 Timeline</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon">🎵</div>
+                        <div class="timeline-content">
+                            <strong>El Inicio</strong>
+                            <p>Recuerdo cuando nos conocimos en TikTok. Habías comentado un video "¿quién para jugar?", y yo andaba buscando lo mismo. ¡Ahí fue el inicio de todo! ;D</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">😂</div>
+                        <div class="timeline-content">
+                            <strong>Momentos Random</strong>
+                            <p>Como siempre serás la chica suertuda jaja (a cabezona, ok no xD). Contigo y los momentos randoms que pasamos alegras cualquier día.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">♑</div>
+                        <div class="timeline-content">
+                            <strong>12 de Enero: Nivel 25</strong>
+                            <p>Signo Capricornio. Dicen que tienen una determinación de acero y logran lo que sea. Con razón eres diferente al resto. ¡Que te vaya bien en todo!</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tab-final" class="tab">
+                <h3 class="section-header">✨ Para Liv</h3>
+                <div class="photo-frame" style="transform: rotate(2deg);">
+                    <img src="foto12.png" class="zoomable" alt="Final" onerror="this.src='https://placehold.co/400x300?text=foto12.png'">
+                </div>
+                <div class="message-card" style="background: #fff; border-color: var(--secondary);">
+                    <p>Bueno Liv, espero te guste. No sabes lo que se me complicó hacer esto jaja, pensaba otra cosa.</p>
+                    <p>Si estuviéramos cerca te hubiera dado algo jaja xD, pero por algo el destino quiso que estemos alejados: para de este modo ser tal como somos y no actuar frente a otros.</p>
+                    <div class="divider"></div>
+                    <p>Así que sigue así y nunca cambies. Además, eso es lo importante ¿no? Bueno, lo más importante son los recuerdos, esos siempre quedarán ;)</p>
+                </div>
+            </section>
+
+        </main>
+
+        <nav class="nav-bar">
+            <button class="nav-btn active" data-target="tab-inicio"><span class="icon">🏠</span>Inicio</button>
+            <button class="nav-btn" data-target="tab-carta"><span class="icon">💌</span>Carta</button>
+            <button class="nav-btn" data-target="tab-galeria"><span class="icon">📸</span>Album</button>
+            <button class="nav-btn" data-target="tab-story"><span class="icon">📅</span>Story</button>
+            <button class="nav-btn" data-target="tab-final"><span class="icon">✨</span>Fin</button>
+        </nav>
+
+    </div>
+
+    <audio id="audioPlayer" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="clickSound">
+        <source src="pop.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
